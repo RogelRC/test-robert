@@ -1,0 +1,198 @@
+.review-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border-left: 4px solid #e0e6ed;
+}
+
+.review-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  transform: translateY(-4px);
+}
+
+.review-card.approved {
+  border-left-color: #27ae60;
+  background: #f8fef8;
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  gap: 1rem;
+}
+
+.review-meta h3 {
+  font-size: 1.15rem;
+  color: #2c3e50;
+  margin-bottom: 0.25rem;
+}
+
+.property-link {
+  /* Override global button styles and make this look like a text link */
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  color: #667eea;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+  font: inherit;
+}
+
+.property-link:hover {
+  color: #764ba2;
+  text-decoration: underline;
+}
+
+.property-link:focus-visible {
+  outline: 2px solid #667eea;
+  outline-offset: 2px;
+}
+
+.review-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.35rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.badge-type {
+  background-color: #e3f2fd;
+  color: #1976d2;
+}
+
+.badge-channel {
+  background-color: #f3e5f5;
+  color: #7b1fa2;
+}
+
+.badge-date {
+  background-color: #fff3e0;
+  color: #e65100;
+}
+
+.review-rating {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.overall-rating {
+  /* Match the style of .rating-badge in ApprovedReviewsList */
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  min-width: 60px;
+  text-align: center;
+}
+
+.review-text {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.categories {
+  margin-bottom: 1rem;
+}
+
+.category-item {
+  margin-bottom: 0.75rem;
+}
+
+.category-name {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #7f8c8d;
+  text-transform: capitalize;
+  margin-bottom: 0.3rem;
+}
+
+.category-bar {
+  height: 24px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 0.5rem;
+  min-width: 30px;
+}
+
+.rating-value {
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.review-actions {
+  border-top: 1px solid #e0e6ed;
+  padding-top: 1rem;
+}
+
+.approval-btn {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid #e0e6ed;
+  background-color: white;
+  color: #667eea;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.approval-btn:hover:not(:disabled) {
+  background-color: #f5f7ff;
+  border-color: #667eea;
+}
+
+.approval-btn.approved {
+  background-color: #27ae60;
+  color: white;
+  border-color: #27ae60;
+}
+
+.approval-btn.approved:hover {
+  background-color: #229954;
+}
+
+.approval-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .review-card {
+    padding: 1rem;
+  }
+
+  .review-header {
+    flex-direction: column;
+  }
+
+  .overall-rating {
+    width: 50px;
+    height: 50px;
+    font-size: 1.5rem;
+  }
+}
